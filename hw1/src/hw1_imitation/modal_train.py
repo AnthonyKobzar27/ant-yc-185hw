@@ -78,3 +78,4 @@ def train_remote(*args: str) -> None:
     )
     run_training(config)
     volume.commit()
+
